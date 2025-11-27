@@ -1,0 +1,18 @@
+============================================================
+E-COMMERCE SALES FORECASTING MODEL - EVALUATION REPORT
+============================================================
+
+MODEL PERFORMANCE METRICS:
+------------------------------------------------------------
+Mean Absolute Error (MAE):        141.99
+Root Mean Squared Error (RMSE):   189.52
+R-squared (R²):                   0.8773
+Mean Absolute Percentage Error:   68.78%
+------------------------------------------------------------
+
+INTERPRETATION:
+------------------------------------------------------------
+- On average, predictions are off by $141.99
+- Model explains 87.7% of variance in sales
+- Typical error is about 68.8% of actual sales
+
